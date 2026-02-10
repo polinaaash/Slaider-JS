@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+:root{
+    --main-or: #E3B873 /*оранжевый плюс активашки*/
+}
+
+body {
+  font-family: 'Nunito Sans', Arial, Helvetica, sans-serif;
+  background-color: oklch(0.145 0 0);
+  color: oklch(0.985 0 0);
+  height: 100vh;
+  overflow: hidden;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 0% 5%;
+}
+
+.active, h1, h4, .hd-sub-txt {
+    color: var(--main-or);
+}
+
+h1,h4 {
+    text-transform: uppercase;
+}
+
+.arr-left,
+.arr-right,
+.tab-item{
+    cursor: pointer;
+}
+
+#arrows-conroller{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#subTextContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 50px;
+}
+.sub-c{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.arr-mid-cnt{
+    display: flex;
+    gap: 10px;
+}
+#container-sld{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#sld-name {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+#left-prj{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
